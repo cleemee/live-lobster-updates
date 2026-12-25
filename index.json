@@ -1,0 +1,238 @@
+{
+  "about": "Package shelf for Live Lobster; fetched by tools/lobster-holen.",
+  "packages": {
+    "dirigent": {
+      "commit": "unknown",
+      "files": [
+        "dirigent/dirigent-unknown-d103bfbb.tar.xz.part00",
+        "dirigent/dirigent-unknown-d103bfbb.tar.xz.part01"
+      ],
+      "made": "2026-12-17T17:53:25Z",
+      "notes": "Dirigent test 2: camera read directly via v4l (YUYV 640x480) when the normal camera path finds no format. Binary only, no source. sha256 d103bfbb971fe3e98eb222a21c92b8e4b52d927ab33802e00f7f71656be6fa31",
+      "sha256": "d103bfbb971fe3e98eb222a21c92b8e4b52d927ab33802e00f7f71656be6fa31",
+      "size": 134308164,
+      "target": "~/dirigent-test/dirigent"
+    },
+    "erde": {
+      "commit": "910c45e9",
+      "files": [
+        "erde/erde-910c45e9-49d86748.tar.xz"
+      ],
+      "made": "2026-12-17T19:51:35Z",
+      "notes": "Erde Runde 4 = main 910c45e (Erde Runde 3 + Warnungen jetzt + L\u00e4nderb\u00f6gen + Beschriftung, PR 361/369). Nur Binary, Testinstanz, nicht die Sendung.",
+      "sha256": "49d867489c0fa0e9e19cb140e060343bc35bc11fb1124aea39311ec1fa6b3bc9",
+      "size": 53522468,
+      "target": "~/erde-test/app"
+    },
+    "ferro": {
+      "commit": "ad21f61",
+      "files": [
+        "ferro/ferro-ad21f61-ec5aab4d.tar.xz"
+      ],
+      "made": "2026-12-17T11:55:17Z",
+      "notes": "Ferrofluid mit Snap + Light Ink weich (PR 353): nur die eigene Ferro-Instanz ~/ferro/app (Port 4489), nicht die Sendung",
+      "sha256": "ec5aab4d126b0ccf6e5a90b3babe7f8803ec43b9c37b9f6df0b0cdd0dc05c5bc",
+      "size": 54522332,
+      "target": "~/ferro"
+    },
+    "fraktal": {
+      "commit": "8f6144d",
+      "files": [
+        "fraktal/fraktal-8f6144d-b3b02245.tar.xz"
+      ],
+      "made": "2026-12-16T22:32:02Z",
+      "notes": "Fractal Dive about 20x faster (float orbit, series approximation, interior check). Own instance port 4493, messen.sh = GPU-only ms per frame.",
+      "sha256": "b3b02245de62e727e6283ea37541190380809df5d93dfafea5d3feb6608083a5",
+      "size": 40008364,
+      "target": "~/fraktal-2"
+    },
+    "ki-chat": {
+      "commit": "8c1e963",
+      "files": [
+        "ki-chat/ki-chat-8c1e963-b92b863f.tar.xz"
+      ],
+      "made": "2026-12-20T15:40:59Z",
+      "notes": "AI chat demo run 9: own face upside down (face swap remix), fun effects in making-of; not for the show",
+      "sha256": "b92b863f5d54ecb633558851d00dc7e1bfc2d87f0f2f3927b7a7d8c6e8f0a033",
+      "size": 73098672,
+      "target": "~/ki-chat"
+    },
+    "klangplatte": {
+      "commit": "c2eb236",
+      "files": [
+        "klangplatte/klangplatte-c2eb236-7f9730d2.tar.xz"
+      ],
+      "made": "2026-12-17T17:48:01Z",
+      "notes": "Klangplatte (Sound-Plate) Testinstanz Port 4495: main + PR 362 + PR 366",
+      "sha256": "7f9730d2b3fbdc0f18cbda50e4f79755b24af6d29e11bea04f7b31356a7ddc2c",
+      "size": 55634256,
+      "target": "~/klangplatte-1"
+    },
+    "next-1217": {
+      "commit": "unknown",
+      "files": [
+        "next-1217/next-1217-unknown-97bb90d3.tar.xz"
+      ],
+      "made": "2026-12-17T19:07:25Z",
+      "notes": "ISF next shaders for show 17.12: Murmuration (round 2, 3f92be3), Collage Machine/Orbit + atlas, Light Ink (2b52528)",
+      "sha256": "97bb90d383d17e411825c7bb797244299642ff65dd3b6dce159e3b7f53cb2aab",
+      "size": 21521816,
+      "target": "~/LiveLobster-pakete/next-1217"
+    },
+    "petrischale": {
+      "commit": "450b94b1",
+      "files": [
+        "petrischale/petrischale-450b94b1-203414f4.tar.xz"
+      ],
+      "made": "2026-12-25T12:46:26Z",
+      "notes": "Petri dish: singer, other instruments and bass each feed a species; plays on macro knobs. No demo scripts inside.",
+      "sha256": "203414f4f7e5aeb6bba833986e6402f774ec932e33dbfb0a244c7033c3356cf5",
+      "size": 59014312,
+      "target": "~/petrischale"
+    },
+    "pinnen": {
+      "commit": "unknown",
+      "files": [
+        "pinnen/pinnen-unknown-98c7cba5.tar.xz"
+      ],
+      "made": "2026-12-20T15:01:13Z",
+      "notes": "Pin tracker test tool round 2: key picture against drift, finds the spot again, hidden while lost",
+      "sha256": "98c7cba5e51e740a2c9b6407bc9d1eeb35dc5dcba73f2cbc754c3fa505a774d6",
+      "size": 304668,
+      "target": "~/ki-chat-demo/pinnen"
+    },
+    "pr401": {
+      "commit": "2dd0582",
+      "files": [
+        "pr401/pr401-2dd0582-4a3d714a.tar.xz"
+      ],
+      "made": "2026-12-22T20:48:42Z",
+      "notes": "PR 401 (10632b0): sound and picture together in recordings; own test folder, port 4481",
+      "sha256": "4a3d714ab71eedd2250eddb703abe3381032407dd47f1d4facf2e44062e6a7db",
+      "size": 65382304,
+      "target": "~/pr401"
+    },
+    "probe": {
+      "commit": "0e5e5787",
+      "files": [
+        "probe/probe-0e5e5787-519d4164.tar.xz"
+      ],
+      "made": "2026-12-19T14:46:14Z",
+      "notes": "probe build main 0e5e578 (PR 386), local model probe 5",
+      "sha256": "519d4164d6b1dac46d86ab4492710a2e57f4dddf2495cbb8558a6b35bc809353",
+      "size": 54690860,
+      "target": "~/LiveLobster-pakete/probe5"
+    },
+    "sendung": {
+      "commit": "02e2158",
+      "files": [
+        "sendung/sendung-02e2158-ada3c509.tar.xz"
+      ],
+      "made": "2026-12-25T00:12:24Z",
+      "notes": "main 02e2158: hidden browser ends with the program, lighter browser sources and card-decoded videos",
+      "sha256": "ada3c5096c71ef1830b20e574e524864d42bc40fabb27bc2bbf6a831673bb8db",
+      "show": true,
+      "size": 67250880,
+      "target": "~/obs-rs-test/obs-rs-linux"
+    },
+    "show-test": {
+      "commit": "f63e94a",
+      "files": [
+        "show-test/show-test-f63e94a-1aac1fc8.tar.xz"
+      ],
+      "made": "2026-12-23T14:13:10Z",
+      "notes": "main f63e94a: Show-Ablauf mit Punkten (402) und Chat-Gedaechtnis (403), eigener Ordner, Port 4483",
+      "sha256": "1aac1fc81a0043417be86e5eb5bc5b19b25c2984768a24a76e1d47783e29377a",
+      "size": 71184492,
+      "target": "~/show-test"
+    },
+    "spielereien": {
+      "commit": "6c07e08",
+      "files": [
+        "spielereien/spielereien-6c07e08-ad8f37dc.tar.xz"
+      ],
+      "made": "2026-12-20T14:56:03Z",
+      "notes": "Spielereien (PR 388): eigene Test-Instanz, Port 4472, ./start.sh, F12 und Saetze wie 'let it rain donuts' tippen",
+      "sha256": "ad8f37dc5a6ed14c94236184ff93faa9d655af5238228b851d19ace8626f5220",
+      "size": 56518224,
+      "target": "~/spielereien-1"
+    },
+    "splats": {
+      "commit": "4487249",
+      "files": [
+        "splats/splats-4487249-d95c0516.tar.xz"
+      ],
+      "made": "2026-12-16T22:52:59Z",
+      "notes": "Splat-Quelle (PR 342, 4487249): eigene Test-Instanz Port 4478, start.py + material + CC0-Song",
+      "sha256": "d95c0516add783c96d80ebcbd413cfdb0af2ff4deeceee8f55d615fe2d19870d",
+      "size": 55181708,
+      "target": "~/splats-test/obs-rs-splats"
+    },
+    "stage": {
+      "commit": "682957f",
+      "files": [
+        "stage/stage-682957f-9f5d769c.tar.xz"
+      ],
+      "made": "2026-12-16T22:02:21Z",
+      "notes": "stage-6: Stadtlichter 8k",
+      "sha256": "9f5d769ca18a4d24b4d52780dec3ba679d571593dcb7c9d04091e121d551d576",
+      "size": 55457416,
+      "target": "~/stage-6"
+    },
+    "stage-1": {
+      "commit": "ae374ed",
+      "files": [
+        "stage-1/stage-1-ae374ed-49e32e40.tar.xz"
+      ],
+      "made": "2026-12-16T18:01:25Z",
+      "notes": "3D stage, first try",
+      "sha256": "49e32e40bd4a959058d03bff69e07eb8b881663ae0240501eb88cda787a7d71e",
+      "size": 46014648,
+      "target": "~/stage-1"
+    },
+    "takt": {
+      "commit": "6104652",
+      "files": [
+        "takt/takt-6104652-a270a8a4.tar.xz"
+      ],
+      "made": "2026-12-16T22:15:32Z",
+      "notes": "takt + Eichvideo und Messreihe jedes 1./2./3. Bild; nur eigene Instanz",
+      "sha256": "a270a8a45af674d7cb54cf366b45146542c5ac04899fa21d9f0298a87a2ab979",
+      "size": 42716396,
+      "target": "~/takt-test/takt"
+    },
+    "video-synth": {
+      "commit": "1b5c431",
+      "files": [
+        "video-synth/video-synth-1b5c431-d10ef9d3.tar.xz"
+      ],
+      "made": "2026-12-17T00:43:06Z",
+      "notes": "Video synth modules (Video Oscillators, Frame Delay, Analog Path) + presets Wave Loom / Ghost Signal, own instance port 4493, PR 351",
+      "sha256": "d10ef9d32eec764ad3f374e28965e0ad755791505fa76cafde3e80e3b9d98674",
+      "size": 39023912,
+      "target": "~/video-synth-1"
+    },
+    "vj-agent": {
+      "commit": "27992b3",
+      "files": [
+        "vj-agent/vj-agent-27992b3-4aaf4a39.tar.xz"
+      ],
+      "made": "2026-12-16T22:58:51Z",
+      "notes": "VJ-Agent (PR 343) als eigene Test-Instanz, Port 4495; python3 start.py, Ergebnis bericht.txt",
+      "sha256": "4aaf4a39f232839883e3e77583cad0c28f8179b856cb696812e8f024567a801c",
+      "size": 40650824,
+      "target": "~/vj-agent-1"
+    },
+    "zuschauerblick": {
+      "commit": "unknown",
+      "files": [
+        "zuschauerblick/zuschauerblick-unknown-3ac19dcc.tar.xz"
+      ],
+      "made": "2026-12-16T20:01:01Z",
+      "notes": "Zuschauer-Blick Messwerkzeug + musikshader, pc-reihe.sh (kein Sendungs-Build)",
+      "sha256": "3ac19dcc8b897b84cfff5b6b124865d5186e10053d8647cde46d3818ca772c4f",
+      "size": 8933496,
+      "target": "~/obs-rs-test/kompression/zuschauerblick"
+    }
+  }
+}
